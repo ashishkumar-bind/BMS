@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+
+}
+
+body{
+    background-color: grey;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+#header{
+background-color: dark;
+position: fixed;
+ top: 0;
+ left: 0;
+ width: 100%;
+ z-index: 99999;
+ /* background-color: black; */
+ height: 5%;
+}
+nav{
+    background-color: dark;
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* padding: 3px; */
+    
+}
+nav ul{
+     display: flex;
+  list-style: none;
+  gap: 20px;
+}
+.logo{
+   /* padding-top: 20px;
+   padding-left: 25px; */
+   font-weight: bold;
+    margin-left: 40px;
+    text-align: center;
+    justify-content: center;
+
+}
+
+.highlight{
+    width: 10px;
+    height: 10px;
+}
+
+ul li{
+display: inline-block;
+list-style: none;
+
+}
+ul li a{
+    
+    text-decoration: none;
+    
+}
+
+button{
+  border: 2px solid black;
+  padding: 4px 12px;
+  margin-right: 40px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px 6px 6px 6px;
+}
+
+/* Login-box */
+.login-box{
+    width:350px;
+    height: 60%;
+    padding:30px;
+    background:white;
+    box-shadow:0px 0px 10px gray;
+    text-align:center;
+    
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    
+    display:none;
+}
+.Rlogin-box{
+    width:400px;
+    height: 70%;
+    padding:30px;
+    background:white;
+    box-shadow:0px 0px 10px gray;
+    text-align:center;
+    
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    
+    display:none;
+   
+}
+.close-btn{
+    float:right;
+    cursor:pointer;
+    font-size:20px;
+}
+.input-txt{
+    margin-top: 15px;
+}
+.input-txt button{
+    background-color: #04AA6D;
+    color: whitesmoke;
+}
+
+#para1{
+    margin-top: 30px;
+}
+
+
+
+
+/* hero section */
+.hero{
+    height: 100vh;
+    position: relative;
+    overflow: hidden;   /* scroll remove */
+}
+
+.hero-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.4;       /* halki image */
+}
+
+.text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+/* Hero New */
+.hero{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+#stats{
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#stats:hover{
+    transform: translateY(-10px);
+}
